@@ -1,0 +1,9 @@
+{
+    "prompt": "A graphic design poster in the authentic style of Soviet Constructivism, circa 1925. The image represents a 'Neural Network' using bold geometric shapes. Layers of solid black circles (neurons) are connected by sharp, thick diagonal red lines (synapses). The composition is dynamic and diagonal, creating a sense of industrial energy. The color palette is strictly limited to deep red, solid black, and an aged cream-paper background. No gradients, no 3D effects, no digital glow. Flat, matte ink texture. The layout is balanced but asymmetrical, following the grid rules of Aleksandr Rodchenko. No text, no labels.",
+    "model": "DALL·E 3",
+    "concept": "Neural Networks",
+    "tradition_name": "Soviet Constructivism",
+    "tradition_period": "1920s–1930s",
+    "tradition_approach": "Used a restricted palette of red, black, and cream with strong diagonal geometries and flat, unshaded shapes to mirror Rodchenko's industrial aesthetic while representing the layered structure of a neural network.",
+    "publish_email": true
+  }
