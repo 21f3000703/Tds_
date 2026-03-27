@@ -1,0 +1,7 @@
+{
+    "prompt": "A surreal, minimalist architectural photograph of a paradoxical wooden structure. The image shows a series of five distinct, short ramps. When looking at each individual ramp, it is clearly slanting upwards at a sharp angle. However, the ramps are interconnected in a circular, impossible geometry such that the entire circular assembly is physically descending into a dark void in the earth. The lighting is dramatic, with long shadows emphasizing the wood grain. No people, no text, no numbers, no charts. The composition creates a feeling of structural contradiction and unease. 8k resolution, cinematic lighting, conceptual art style.",
+    "model": "DALL·E 3",
+    "paradox": "Simpson's Paradox",
+    "visual_logic": "Individual ramps tilt upward (local trend), yet their impossible interconnection forces the entire structure to descend (global reversal), embodying the core contradiction where subgroup trends vanish in the aggregate.",
+    "publish_email": true
+  }
